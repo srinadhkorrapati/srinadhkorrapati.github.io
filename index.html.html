@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Srinadh Korrapati, Python Engineer</title>
+<meta name="claude:search" content="Interactive portfolio website for Srinadh Korrapati, a Python engineer. Visitors pick projects from a row of parking-bay style tabs, explore skills and read education and certifications. Blue and yellow developer resume page.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f6fb;--ink:#122044;--soft:#4b5878;--panel:#fff;--blue:#2447c9;--on:#fff;--yellow:#ffcc33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1630;--ink:#eef2ff;--soft:#aab6da;--panel:#18234a;--blue:#8aa4ff;--on:#0e1630;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1630;--ink:#eef2ff;--soft:#aab6da;--panel:#18234a;--blue:#8aa4ff;--on:#0e1630;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+main,nav{max-width:880px;margin:auto;padding:0 22px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding-top:18px}
+a{color:var(--blue);font-weight:600}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.8rem,10vw,5.6rem);margin:56px 0 12px;font-weight:800;letter-spacing:-.02em}
+h2{font-size:2rem;margin:72px 0 18px}
+p{max-width:65ch;color:var(--soft)}
+.btn,button{font:600 1rem Figtree,system-ui,sans-serif;border:2px solid var(--blue);border-radius:8px;padding:9px 16px;background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block}
+.btn.main,button[aria-pressed="true"]{background:var(--blue);color:var(--on)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.lot{display:grid;grid-template-columns:repeat(3,1fr);border-top:5px solid var(--yellow)}
+.lot button{border:0;border-right:3px dashed var(--yellow);border-radius:0;min-height:130px;text-align:left;vertical-align:bottom}
+.lot button:first-child{border-left:3px dashed var(--yellow)}
+.panel{background:var(--panel);border-radius:14px;padding:24px;margin-top:16px}
+.panel h3{margin:0;font-size:1.5rem}
+li{margin:6px 0}
+@media(max-width:600px){.lot{grid-template-columns:1fr}.lot button{min-height:64px;border-bottom:3px dashed var(--yellow)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<main>
+<h1>Srinadh Korrapati</h1>
+<p><strong>Python Engineer.</strong> Full stack developer in web and data automation, with a strong foundation in Python and SQL. I’ve built web platforms for school admissions, vehicle parking and pilgrim safety.</p>
+<div class="row"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+
+<h2 id="projects">Projects</h2>
+<div class="lot" id="lot"></div>
+<div class="panel" id="detail" aria-live="polite"></div>
+
+<h2 id="skills">Skills</h2>
+<div class="row" id="cats"></div>
+<div class="panel" id="skill" aria-live="polite"></div>
+
+<h2 id="education">Education</h2>
+<h3>QIS College of Engineering and Technology, Ongole</h3>
+<p>B.Tech in Computer Science &amp; Engineering, from July 2022. CGPA 8.00.</p>
+<h3>Virtual internships (AICTE EduSkills)</h3>
+<ul>
+<li>Python Full Stack, April to June 2025</li>
+<li>Google Android Developer, July to September 2024</li>
+<li>Palo Alto Cyber Security, April to June 2024</li>
+</ul>
+
+<h2 id="contact">Contact</h2>
+<p>Write to me about Python and web development roles.</p>
+<div class="row"><a class="btn main" href="mailto:srinadhkorrapati9@gmail.com">srinadhkorrapati9@gmail.com</a><a class="btn" href="https://linkedin.com/in/srinadh-korrapati-b72184291" target="_blank" rel="noopener">LinkedIn</a><button id="copy">Copy email</button></div>
+<p style="margin:40px 0">Talluru, India</p>
+</main>
+<script>
+const projects=[
+["Online school admissions","A web application that moves the school admission process online for students and administrators.",["Registration and secure login","Admission form with validation","Document upload and verification","Admin dashboard for applications","Application status tracking","Database storage for student records"]],
+["Smart vehicle parking","A system to check availability, reserve slots and manage vehicle entries and exits in real time.",["Interactive slot booking and monitoring","Real-time availability tracking","Automated entry and exit logging","Search for free spaces","Admin dashboard for slots, users and data","Less congestion through optimized slot allocation"]],
+["Pilgrimage crowd safety","A portal to monitor and manage crowd density at pilgrimage locations in real time.",["Live crowd tracking and route guidance","Dashboard to analyze crowd flow","Registration, location tracking and notifications","Alerts for stampedes, medical needs and congestion"]]];
+const skills={"Languages":"Python, JavaScript, HTML, CSS, PHP","Frameworks":"Flask, Django, Node.js","Databases":"MongoDB, MySQL","Tools":"Git, VS Code"};
+function tabs(box,names,show){
+  names.forEach((n,i)=>{const b=document.createElement("button");b.textContent=n;b.onclick=()=>{[...box.children].forEach(c=>c.setAttribute("aria-pressed",c===b));show(i)};box.append(b)});
+  box.firstChild.click();
+}
+const $=id=>document.getElementById(id);
+tabs($("lot"),projects.map(p=>p[0]),i=>{const[t,d,l]=projects[i];$("detail").innerHTML=`<h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul>`});
+tabs($("cats"),Object.keys(skills),i=>{$("skill").textContent=Object.values(skills)[i]});
+$("copy").onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText("srinadhkorrapati9@gmail.com");b.textContent="Copied"}catch{b.textContent="Copy failed, select the address"}};
+</script>
+</body>
+</html>
