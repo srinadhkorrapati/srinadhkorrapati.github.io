@@ -85,6 +85,7 @@ h1{font-family:var(--disp);font-weight:800;font-size:clamp(3rem,8.4vw,7rem);line
 .ico{width:58px;height:58px;border-radius:14px;display:grid;place-items:center;font-size:1.6rem;background:rgba(99,102,241,.15)}
 .card h3{margin:0;font-family:var(--disp);font-size:1.25rem}
 .card p{margin:0;color:var(--muted);font-size:.97rem}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.97rem;display:grid;gap:6px}
 .date{color:#22d3ee;font-size:.88rem}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .chips span{font-size:.8rem;padding:4px 12px;border-radius:99px;background:rgba(99,102,241,.14);color:#aeb2ff}
@@ -162,9 +163,9 @@ footer b{color:var(--pink)}
   <div class="lab">Portfolio</div>
   <h2>Featured <em>Projects</em></h2>
   <div class="grid">
-    <div class="card"><div class="ico">🎓</div><h3>School Admissions Platform</h3><p>Web platform that moves school admissions online: applicant forms, record keeping and data automation in Python with a SQL backend.</p><div class="chips"><span>Python</span><span>SQL</span><span>Web</span></div></div>
-    <div class="card"><div class="ico">🅿️</div><h3>Vehicle Parking System</h3><p>Full-stack parking platform for managing vehicle entry, available bays and bookings, with automated data handling behind it.</p><div class="chips"><span>Python</span><span>SQL</span><span>Full-stack</span></div></div>
-    <div class="card"><div class="ico">🛟</div><h3>Pilgrim Safety Platform</h3><p>Safety-focused web platform built to keep pilgrims informed and protected, using automated alerts and a Python backend.</p><div class="chips"><span>Python</span><span>Automation</span><span>Web</span></div></div>
+    <div class="card"><div class="ico">🎟️</div><h3>Event Management System</h3><ul><li>Multi-role web app: organizers create events, customers search and book tickets, and admins approve events and monitor payments.</li><li>Role-based access, secure authentication, transaction-safe ticket booking, email confirmations and PDF ticket generation.</li><li>Designed the MySQL schema and wrote 16 automated tests.</li></ul><div class="chips"><span>Python</span><span>Django</span><span>MySQL</span><span>Bootstrap</span></div></div>
+    <div class="card"><div class="ico">🅿️</div><h3>Vehicle Parking System</h3><ul><li>Web app to manage parking slots, vehicle entry and exit, and automatic fee calculation with receipts.</li><li>Admin and user dashboards with real-time slot availability, parking history and revenue statistics.</li><li>Secure authentication, input validation and a MySQL database using Django ORM.</li></ul><div class="chips"><span>Python</span><span>Django</span><span>MySQL</span><span>Bootstrap</span></div></div>
+    <div class="card"><div class="ico">🛟</div><h3>Pilgrim Safety Platform</h3><ul><li>Web platform where pilgrims send SOS alerts with live location, and authorities monitor crowds and respond to incidents.</li><li>Crowd-density alerts, emergency contact notifications, lost-and-found reporting and an admin dashboard with incident tracking.</li><li>Secure role-based access and a MySQL database using Django ORM.</li></ul><div class="chips"><span>Python</span><span>Django</span><span>MySQL</span><span>JavaScript</span></div></div>
   </div>
 </section>
 
@@ -194,7 +195,7 @@ footer b{color:var(--pink)}
         <a class="crd" href="https://mail.google.com/mail/?view=cm&fs=1&to=srinadhkorrapati9@gmail.com&su=Hello%20Srinadh" target="_blank" rel="noopener"><div class="ico">📧</div><div><small>Email</small><b>srinadhkorrapati9@gmail.com</b></div></a>
         <a class="crd" href="tel:+918978267254"><div class="ico">📱</div><div><small>Phone</small><b>+91 8978267254</b></div></a>
         <a class="crd" href="https://linkedin.com/in/srinadh-korrapati-b72184291" target="_blank" rel="noopener"><div class="ico">💼</div><div><small>LinkedIn</small><b>srinadh-korrapati</b></div></a>
-        <div class="crd"><div class="ico">📍</div><div><small>Location</small><b>Talluru, India</b></div></div>
+        <a class="crd" href="https://www.google.com/maps/search/?api=1&query=Hyderabad%2C%20Telangana%2C%20India" target="_blank" rel="noopener"><div class="ico">📍</div><div><small>Location</small><b>Hyderabad</b></div></a>
         <div class="crd"><div class="ico">🧑‍💻</div><div><small>Availability</small><b>Open to Python &amp; Web Development Roles</b></div></div>
       </div>
     </div>
