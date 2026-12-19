@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Srinadh Korrapati — Software Engineer</title>
-<meta name="claude:search" content="Dark single-page developer portfolio for Srinadh Korrapati, a software engineer. Features an animated particle network background, gradient hero name, orbiting profile card, skill bars, project and internship cards, education and contact sections. Styled after a neon indigo, pink and cyan student portfolio template.">
+<meta name="claude:search" content="Dark single-page developer portfolio for Srinadh Korrapati, a software engineer. Features an animated particle network background, gradient hero name, orbiting profile card, skillbars, project and internship cards, education and contact sections. Styled after a neon indigo, pink and cyan student portfolio template.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@700;800&display=swap">
